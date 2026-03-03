@@ -1,0 +1,6 @@
+@EndoscopyConsumableManagementSystem_HostAddress = http://localhost:5191
+
+GET {{EndoscopyConsumableManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

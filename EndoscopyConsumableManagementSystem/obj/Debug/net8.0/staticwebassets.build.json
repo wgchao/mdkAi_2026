@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "aAaB2zkfrcR1JmxUNDQ6kF5oFGZ6QSJO9N32k9OnSrg=",
+  "Source": "EndoscopyConsumableManagementSystem",
+  "BasePath": "_content/EndoscopyConsumableManagementSystem",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
